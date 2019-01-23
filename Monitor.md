@@ -13,7 +13,11 @@
 *CREAR UNIT TEST PARA ESTOS METODOS*
 
 *Monitor andando (18/01)
+*Monitor andando POSTA (23/01) 8)
+
 Por ver:
 *Probar el monitor con políticas
 *Comprobar realmente si la red se traba
 *Probar la red en el monitor
+
+* Modificar los invariantes.
