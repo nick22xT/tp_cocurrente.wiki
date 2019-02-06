@@ -21,3 +21,9 @@ Por ver:
 *Probar la red en el monitor
 
 * Modificar los invariantes.
+
+--- PREGUNTAS A MICOLINI:
+* Ver si esta bien hecha la politica con matrices.
+* Ver si es necesario implementar prioridades. En el caso que si se implementen, ver cómo (con numeros, etc).
+* Si al agregar un brazo inhibidor se sigue cumpliendo la politica.
+* Ya que tenemos que elegir una sola política, ver de hacer la red respecto a ella y no una "red universal".
